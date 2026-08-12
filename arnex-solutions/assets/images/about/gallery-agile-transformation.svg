@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img">
+  <defs>
+    <linearGradient id="bgc01" x1="0" y1="0" x2="720" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/><stop offset=".62" stop-color="#F7FAFE"/><stop offset="1" stop-color="#EEF4FF"/>
+    </linearGradient>
+    <radialGradient id="gac01" cx="0" cy="0" r="1" gradientTransform="translate(590 64) scale(374)">
+      <stop stop-color="#2563EB" stop-opacity=".20"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gbc01" cx="0" cy="0" r="1" gradientTransform="translate(100 352) scale(324)">
+      <stop stop-color="#06B6D4" stop-opacity=".16"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grc01" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0v36" fill="none" stroke="#0F172A" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="720" height="400" fill="url(#bgc01)"/>
+  <rect width="720" height="400" fill="url(#grc01)"/>
+  <rect width="720" height="400" fill="url(#gac01)"/>
+  <rect width="720" height="400" fill="url(#gbc01)"/>
+  <rect x="56" y="52" width="46" height="4" rx="2" fill="#2563EB"/><circle cx="360" cy="196" r="128" fill="none" stroke="#0F172A" stroke-opacity=".09" stroke-width="1.5"/><circle cx="360" cy="196" r="86" fill="none" stroke="#0F172A" stroke-opacity=".07" stroke-width="1.5"/><circle cx="360" cy="196" r="128" fill="none" stroke="#2563EB" stroke-width="5" stroke-linecap="round" stroke-dasharray="508 296" transform="rotate(-90 360 196)"/><circle cx="360" cy="196" r="86" fill="none" stroke="#06B6D4" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="236 305" transform="rotate(-90 360 196)" opacity=".6"/><circle cx="360.0" cy="68.0" r="10" fill="#fff" stroke="#2563EB" stroke-width="3.2"/><circle cx="470.9" cy="132.0" r="10" fill="#fff" stroke="#06B6D4" stroke-width="3.2"/><circle cx="470.9" cy="260.0" r="10" fill="#fff" stroke="#2563EB" stroke-width="3.2"/><circle cx="360.0" cy="324.0" r="10" fill="#fff" stroke="#06B6D4" stroke-width="3.2"/><circle cx="249.1" cy="260.0" r="10" fill="#fff" stroke="#2563EB" stroke-width="3.2"/><circle cx="249.1" cy="132.0" r="10" fill="#fff" stroke="#06B6D4" stroke-width="3.2"/><circle cx="360" cy="196" r="20" fill="#2563EB" opacity=".92"/>
+</svg>

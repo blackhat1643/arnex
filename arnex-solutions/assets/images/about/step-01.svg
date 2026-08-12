@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" role="img">
+  <defs>
+    <linearGradient id="bgs01" x1="0" y1="0" x2="560" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/><stop offset=".62" stop-color="#F7FAFE"/><stop offset="1" stop-color="#EEF4FF"/>
+    </linearGradient>
+    <radialGradient id="gas01" cx="0" cy="0" r="1" gradientTransform="translate(459 64) scale(291)">
+      <stop stop-color="#2563EB" stop-opacity=".20"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gbs01" cx="0" cy="0" r="1" gradientTransform="translate(78 352) scale(252)">
+      <stop stop-color="#06B6D4" stop-opacity=".16"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grs01" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#0F172A" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="560" height="400" fill="url(#bgs01)"/>
+  <rect width="560" height="400" fill="url(#grs01)"/>
+  <rect width="560" height="400" fill="url(#gas01)"/>
+  <rect width="560" height="400" fill="url(#gbs01)"/>
+  <circle cx="250" cy="182" r="86" fill="none" stroke="#2563EB" stroke-width="4"/><circle cx="250" cy="182" r="86" fill="#2563EB" fill-opacity=".07"/><path d="M312 244 L400 332" stroke="#2563EB" stroke-width="14" stroke-linecap="round"/><rect x="204" y="140" width="40" height="10" rx="5" fill="#06B6D4" opacity="0.35"/><rect x="204" y="156" width="77" height="10" rx="5" fill="#06B6D4" opacity="0.50"/><rect x="204" y="172" width="114" height="10" rx="5" fill="#06B6D4" opacity="0.65"/><rect x="204" y="188" width="59" height="10" rx="5" fill="#06B6D4" opacity="0.80"/><rect x="204" y="204" width="96" height="10" rx="5" fill="#06B6D4" opacity="0.35"/><rect x="204" y="220" width="41" height="10" rx="5" fill="#06B6D4" opacity="0.50"/><rect x="204" y="236" width="78" height="10" rx="5" fill="#06B6D4" opacity="0.65"/>
+</svg>

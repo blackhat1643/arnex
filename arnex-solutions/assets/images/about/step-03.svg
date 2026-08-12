@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" role="img">
+  <defs>
+    <linearGradient id="bgs03" x1="0" y1="0" x2="560" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/><stop offset=".62" stop-color="#F7FAFE"/><stop offset="1" stop-color="#EEF4FF"/>
+    </linearGradient>
+    <radialGradient id="gas03" cx="0" cy="0" r="1" gradientTransform="translate(459 64) scale(291)">
+      <stop stop-color="#7C3AED" stop-opacity=".20"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gbs03" cx="0" cy="0" r="1" gradientTransform="translate(78 352) scale(252)">
+      <stop stop-color="#2563EB" stop-opacity=".16"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grs03" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#0F172A" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="560" height="400" fill="url(#bgs03)"/>
+  <rect width="560" height="400" fill="url(#grs03)"/>
+  <rect width="560" height="400" fill="url(#gas03)"/>
+  <rect width="560" height="400" fill="url(#gbs03)"/>
+  <rect x="86" y="88" width="330" height="200" rx="16" fill="#fff" stroke="#7C3AED" stroke-opacity=".45" stroke-width="2"/><rect x="86" y="88" width="330" height="34" rx="16" fill="#7C3AED" opacity=".14"/><path d="M214 158 l86 50-86 50z" fill="#7C3AED" opacity=".85"/><rect x="86" y="322" width="330" height="10" rx="5" fill="#0F172A" fill-opacity=".05"/><rect x="86" y="322" width="300" height="10" rx="5" fill="#7C3AED" opacity="0.75"/><rect x="74" y="322" width="4" height="10" rx="2" fill="#7C3AED" opacity=".5"/><rect x="86" y="344" width="330" height="10" rx="5" fill="#0F172A" fill-opacity=".05"/><rect x="86" y="344" width="236" height="10" rx="5" fill="#2563EB" opacity="0.63"/><rect x="74" y="344" width="4" height="10" rx="2" fill="#7C3AED" opacity=".5"/><rect x="86" y="366" width="330" height="10" rx="5" fill="#0F172A" fill-opacity=".05"/><rect x="86" y="366" width="176" height="10" rx="5" fill="#7C3AED" opacity="0.51"/><rect x="74" y="366" width="4" height="10" rx="2" fill="#7C3AED" opacity=".5"/><rect x="86" y="388" width="330" height="10" rx="5" fill="#0F172A" fill-opacity=".05"/><rect x="86" y="388" width="108" height="10" rx="5" fill="#2563EB" opacity="0.39"/><rect x="74" y="388" width="4" height="10" rx="2" fill="#7C3AED" opacity=".5"/>
+</svg>

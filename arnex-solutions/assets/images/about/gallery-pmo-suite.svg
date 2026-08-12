@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img">
+  <defs>
+    <linearGradient id="bgc04" x1="0" y1="0" x2="720" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/><stop offset=".62" stop-color="#F7FAFE"/><stop offset="1" stop-color="#EEF4FF"/>
+    </linearGradient>
+    <radialGradient id="gac04" cx="0" cy="0" r="1" gradientTransform="translate(590 64) scale(374)">
+      <stop stop-color="#6D28D9" stop-opacity=".20"/><stop offset="1" stop-color="#6D28D9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gbc04" cx="0" cy="0" r="1" gradientTransform="translate(100 352) scale(324)">
+      <stop stop-color="#06B6D4" stop-opacity=".16"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grc04" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0v36" fill="none" stroke="#0F172A" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="720" height="400" fill="url(#bgc04)"/>
+  <rect width="720" height="400" fill="url(#grc04)"/>
+  <rect width="720" height="400" fill="url(#gac04)"/>
+  <rect width="720" height="400" fill="url(#gbc04)"/>
+  <rect x="56" y="52" width="46" height="4" rx="2" fill="#6D28D9"/><rect x="72" y="78" width="560" height="26" rx="8" fill="#0F172A" fill-opacity=".035"/><rect x="96" y="78" width="150" height="26" rx="8" fill="#6D28D9" opacity="0.42"/><circle cx="246" cy="91" r="5" fill="#fff" stroke="#6D28D9" stroke-width="2.4"/><rect x="72" y="120" width="560" height="26" rx="8" fill="#0F172A" fill-opacity=".035"/><rect x="167" y="120" width="247" height="26" rx="8" fill="#06B6D4" opacity="0.50"/><circle cx="414" cy="133" r="5" fill="#fff" stroke="#6D28D9" stroke-width="2.4"/><rect x="72" y="162" width="560" height="26" rx="8" fill="#0F172A" fill-opacity=".035"/><rect x="238" y="162" width="344" height="26" rx="8" fill="#6D28D9" opacity="0.58"/><circle cx="582" cy="175" r="5" fill="#fff" stroke="#6D28D9" stroke-width="2.4"/><rect x="72" y="204" width="560" height="26" rx="8" fill="#0F172A" fill-opacity=".035"/><rect x="159" y="204" width="191" height="26" rx="8" fill="#06B6D4" opacity="0.66"/><circle cx="350" cy="217" r="5" fill="#fff" stroke="#6D28D9" stroke-width="2.4"/><rect x="72" y="246" width="560" height="26" rx="8" fill="#0F172A" fill-opacity=".035"/><rect x="230" y="246" width="288" height="26" rx="8" fill="#6D28D9" opacity="0.74"/><circle cx="518" cy="259" r="5" fill="#fff" stroke="#6D28D9" stroke-width="2.4"/><rect x="72" y="288" width="560" height="26" rx="8" fill="#0F172A" fill-opacity=".035"/><rect x="151" y="288" width="385" height="26" rx="8" fill="#06B6D4" opacity="0.82"/><circle cx="536" cy="301" r="5" fill="#fff" stroke="#6D28D9" stroke-width="2.4"/><line x1="408" y1="60" x2="408" y2="352" stroke="#06B6D4" stroke-width="2" stroke-dasharray="5 6" opacity=".7"/><circle cx="408" cy="60" r="6" fill="#06B6D4"/>
+</svg>

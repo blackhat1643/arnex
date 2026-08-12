@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="b03" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#F1F6FD"/>
+    </linearGradient>
+    <radialGradient id="o03" cx="0" cy="0" r="1" gradientTransform="translate(520 60) scale(300)">
+      <stop stop-color="#7C3AED" stop-opacity=".16"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="p03" cx="0" cy="0" r="1" gradientTransform="translate(100 350) scale(260)">
+      <stop stop-color="#2563EB" stop-opacity=".14"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="g03" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#0F172A" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" fill="url(#b03)"/>
+  <rect width="640" height="400" fill="url(#g03)"/>
+  <rect width="640" height="400" fill="url(#o03)"/>
+  <rect width="640" height="400" fill="url(#p03)"/>
+  <g><circle cx="320" cy="200" r="126" fill="none" stroke="#0F172A" stroke-opacity=".1" stroke-width="1.5"/><circle cx="320" cy="200" r="84" fill="none" stroke="#0F172A" stroke-opacity=".08" stroke-width="1.5"/><circle cx="320" cy="200" r="126" fill="none" stroke="#7C3AED" stroke-width="4" stroke-linecap="round" stroke-dasharray="500 292" transform="rotate(-90 320 200)"/><circle cx="320" cy="200" r="84" fill="none" stroke="#2563EB" stroke-width="3" stroke-linecap="round" stroke-dasharray="230 298" transform="rotate(-90 320 200)" opacity=".65"/><circle cx="320.0" cy="74.0" r="9" fill="#fff" stroke="#7C3AED" stroke-width="3"/><circle cx="429.1" cy="137.0" r="9" fill="#fff" stroke="#2563EB" stroke-width="3"/><circle cx="429.1" cy="263.0" r="9" fill="#fff" stroke="#7C3AED" stroke-width="3"/><circle cx="320.0" cy="326.0" r="9" fill="#fff" stroke="#2563EB" stroke-width="3"/><circle cx="210.9" cy="263.0" r="9" fill="#fff" stroke="#7C3AED" stroke-width="3"/><circle cx="210.9" cy="137.0" r="9" fill="#fff" stroke="#2563EB" stroke-width="3"/><circle cx="320" cy="200" r="18" fill="#7C3AED" opacity=".9"/></g>
+  <text x="34" y="368" font-family="JetBrains Mono, monospace" font-size="14" letter-spacing="4" fill="#0F172A" fill-opacity=".3">03</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/><stop offset=".6" stop-color="#F5F8FD"/><stop offset="1" stop-color="#EEF4FF"/>
+    </linearGradient>
+    <radialGradient id="orbA" cx="0" cy="0" r="1" gradientTransform="translate(960 120) scale(420)">
+      <stop stop-color="#2563EB" stop-opacity=".2"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbB" cx="0" cy="0" r="1" gradientTransform="translate(160 570) scale(380)">
+      <stop stop-color="#7C3AED" stop-opacity=".17"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="txt" x1="80" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0891B2"/><stop offset=".45" stop-color="#2563EB"/><stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="80" y1="80" x2="140" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#06B6D4"/><stop offset=".5" stop-color="#2563EB"/><stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0v48" fill="none" stroke="#0F172A" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#orbA)"/>
+  <rect width="1200" height="630" fill="url(#orbB)"/>
+  <circle cx="1055" cy="148" r="1" fill="#2563EB" opacity="0.34"/><circle cx="1099" cy="56" r="2" fill="#2563EB" opacity="0.17"/><circle cx="296" cy="24" r="3" fill="#2563EB" opacity="0.18"/><circle cx="638" cy="168" r="2" fill="#2563EB" opacity="0.30"/><circle cx="263" cy="443" r="3" fill="#2563EB" opacity="0.10"/><circle cx="779" cy="145" r="2" fill="#2563EB" opacity="0.18"/><circle cx="58" cy="189" r="1" fill="#2563EB" opacity="0.30"/><circle cx="735" cy="485" r="2" fill="#2563EB" opacity="0.28"/><circle cx="631" cy="264" r="1" fill="#2563EB" opacity="0.10"/><circle cx="485" cy="588" r="1" fill="#2563EB" opacity="0.19"/><circle cx="1072" cy="376" r="3" fill="#2563EB" opacity="0.29"/><circle cx="251" cy="208" r="1" fill="#2563EB" opacity="0.26"/><circle cx="651" cy="221" r="3" fill="#2563EB" opacity="0.24"/><circle cx="487" cy="77" r="1" fill="#2563EB" opacity="0.34"/><circle cx="264" cy="539" r="1" fill="#2563EB" opacity="0.23"/><circle cx="410" cy="238" r="1" fill="#2563EB" opacity="0.21"/><circle cx="736" cy="617" r="1" fill="#2563EB" opacity="0.17"/><circle cx="689" cy="418" r="3" fill="#2563EB" opacity="0.31"/><circle cx="1109" cy="155" r="1" fill="#2563EB" opacity="0.27"/><circle cx="356" cy="548" r="2" fill="#2563EB" opacity="0.13"/><circle cx="656" cy="161" r="1" fill="#2563EB" opacity="0.14"/><circle cx="372" cy="598" r="2" fill="#2563EB" opacity="0.30"/><circle cx="785" cy="407" r="2" fill="#2563EB" opacity="0.30"/><circle cx="836" cy="416" r="2" fill="#2563EB" opacity="0.28"/><circle cx="914" cy="618" r="3" fill="#2563EB" opacity="0.26"/><circle cx="97" cy="402" r="2" fill="#2563EB" opacity="0.16"/><circle cx="388" cy="115" r="1" fill="#2563EB" opacity="0.10"/><circle cx="1152" cy="92" r="3" fill="#2563EB" opacity="0.25"/><circle cx="1141" cy="560" r="3" fill="#2563EB" opacity="0.12"/><circle cx="679" cy="589" r="1" fill="#2563EB" opacity="0.14"/><circle cx="735" cy="386" r="3" fill="#2563EB" opacity="0.11"/><circle cx="684" cy="429" r="3" fill="#2563EB" opacity="0.27"/><circle cx="945" cy="102" r="1" fill="#2563EB" opacity="0.34"/><circle cx="718" cy="228" r="3" fill="#2563EB" opacity="0.31"/><circle cx="664" cy="430" r="3" fill="#2563EB" opacity="0.25"/><circle cx="551" cy="563" r="2" fill="#2563EB" opacity="0.11"/><circle cx="803" cy="332" r="2" fill="#2563EB" opacity="0.30"/><circle cx="40" cy="201" r="3" fill="#2563EB" opacity="0.23"/><circle cx="570" cy="145" r="1" fill="#2563EB" opacity="0.21"/><circle cx="1047" cy="68" r="1" fill="#2563EB" opacity="0.23"/><circle cx="508" cy="217" r="1" fill="#2563EB" opacity="0.33"/><circle cx="1073" cy="338" r="2" fill="#2563EB" opacity="0.12"/><circle cx="852" cy="522" r="2" fill="#2563EB" opacity="0.14"/><circle cx="952" cy="623" r="3" fill="#2563EB" opacity="0.24"/><circle cx="1072" cy="622" r="3" fill="#2563EB" opacity="0.21"/><circle cx="373" cy="52" r="3" fill="#2563EB" opacity="0.11"/><circle cx="740" cy="207" r="3" fill="#2563EB" opacity="0.20"/><circle cx="731" cy="394" r="2" fill="#2563EB" opacity="0.15"/><circle cx="287" cy="384" r="2" fill="#2563EB" opacity="0.20"/><circle cx="904" cy="178" r="3" fill="#2563EB" opacity="0.14"/><circle cx="440" cy="409" r="2" fill="#2563EB" opacity="0.18"/><circle cx="307" cy="32" r="3" fill="#2563EB" opacity="0.17"/><circle cx="780" cy="274" r="1" fill="#2563EB" opacity="0.14"/><circle cx="108" cy="510" r="2" fill="#2563EB" opacity="0.13"/><circle cx="1067" cy="630" r="1" fill="#2563EB" opacity="0.34"/><circle cx="964" cy="583" r="2" fill="#2563EB" opacity="0.27"/><circle cx="433" cy="333" r="3" fill="#2563EB" opacity="0.31"/><circle cx="837" cy="34" r="1" fill="#2563EB" opacity="0.19"/><circle cx="16" cy="447" r="2" fill="#2563EB" opacity="0.33"/><circle cx="1150" cy="193" r="3" fill="#2563EB" opacity="0.33"/><circle cx="196" cy="191" r="1" fill="#2563EB" opacity="0.14"/><circle cx="97" cy="144" r="1" fill="#2563EB" opacity="0.29"/><circle cx="503" cy="175" r="2" fill="#2563EB" opacity="0.17"/><circle cx="1119" cy="565" r="3" fill="#2563EB" opacity="0.33"/>
+
+  <g transform="translate(80 78)">
+    <rect width="58" height="58" rx="16" fill="url(#mark)"/>
+    <path d="M29 13 L42.5 42h-7.3L29 28.6 22.8 42H15.5L29 13Z" fill="#fff"/>
+    <text x="76" y="27" font-family="Sora, Segoe UI, sans-serif" font-size="26" font-weight="700" letter-spacing="-1" fill="#0B1220">Arnex</text>
+    <text x="76" y="48" font-family="JetBrains Mono, monospace" font-size="12" letter-spacing="5" fill="#8792A8">SOLUTIONS</text>
+  </g>
+
+  <text x="80" y="290" font-family="Sora, Segoe UI, sans-serif" font-size="66" font-weight="600" letter-spacing="-3" fill="#0B1220">We help you to invent</text>
+  <text x="80" y="368" font-family="Sora, Segoe UI, sans-serif" font-size="66" font-weight="600" letter-spacing="-3" fill="#0B1220">the future by</text>
+  <text x="80" y="446" font-family="Sora, Segoe UI, sans-serif" font-size="66" font-weight="600" letter-spacing="-3" fill="url(#txt)">Delivering Innovations</text>
+
+  <text x="80" y="536" font-family="JetBrains Mono, monospace" font-size="16" letter-spacing="4" fill="#5A6782">AGILE  ·  DATA  ·  SALESFORCE  ·  PMO  ·  MOBILE  ·  SECURITY  ·  SAS CLINICAL</text>
+  <rect x="80" y="562" width="140" height="4" rx="2" fill="url(#txt)"/>
+</svg>

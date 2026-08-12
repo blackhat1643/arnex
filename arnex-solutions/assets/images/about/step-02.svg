@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" role="img">
+  <defs>
+    <linearGradient id="bgs02" x1="0" y1="0" x2="560" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/><stop offset=".62" stop-color="#F7FAFE"/><stop offset="1" stop-color="#EEF4FF"/>
+    </linearGradient>
+    <radialGradient id="gas02" cx="0" cy="0" r="1" gradientTransform="translate(459 64) scale(291)">
+      <stop stop-color="#0891B2" stop-opacity=".20"/><stop offset="1" stop-color="#0891B2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gbs02" cx="0" cy="0" r="1" gradientTransform="translate(78 352) scale(252)">
+      <stop stop-color="#2563EB" stop-opacity=".16"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grs02" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#0F172A" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="560" height="400" fill="url(#bgs02)"/>
+  <rect width="560" height="400" fill="url(#grs02)"/>
+  <rect width="560" height="400" fill="url(#gas02)"/>
+  <rect width="560" height="400" fill="url(#gbs02)"/>
+  <rect x="74" y="96" width="300" height="76" rx="14" fill="#fff" stroke="#0891B2" stroke-opacity=".5" stroke-width="2"/><rect x="96" y="116" width="300" height="76" rx="14" fill="#fff" stroke="#0891B2" stroke-opacity=".5" stroke-width="2"/><rect x="118" y="136" width="300" height="76" rx="14" fill="#fff" stroke="#0891B2" stroke-opacity=".5" stroke-width="2"/><rect x="118" y="136" width="300" height="76" rx="14" fill="#0891B2" fill-opacity=".14"/><circle cx="156" cy="296" r="8" fill="#2563EB" opacity="0.40"/><line x1="164" y1="296" x2="210" y2="296" stroke="#0891B2" stroke-opacity=".4" stroke-width="2"/><circle cx="218" cy="296" r="8" fill="#2563EB" opacity="0.52"/><line x1="226" y1="296" x2="272" y2="296" stroke="#0891B2" stroke-opacity=".4" stroke-width="2"/><circle cx="280" cy="296" r="8" fill="#2563EB" opacity="0.64"/><line x1="288" y1="296" x2="334" y2="296" stroke="#0891B2" stroke-opacity=".4" stroke-width="2"/><circle cx="342" cy="296" r="8" fill="#2563EB" opacity="0.76"/><line x1="350" y1="296" x2="396" y2="296" stroke="#0891B2" stroke-opacity=".4" stroke-width="2"/><circle cx="404" cy="296" r="8" fill="#2563EB" opacity="0.88"/>
+</svg>

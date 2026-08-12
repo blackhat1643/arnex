@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img">
+  <defs>
+    <linearGradient id="bgc03" x1="0" y1="0" x2="720" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/><stop offset=".62" stop-color="#F7FAFE"/><stop offset="1" stop-color="#EEF4FF"/>
+    </linearGradient>
+    <radialGradient id="gac03" cx="0" cy="0" r="1" gradientTransform="translate(590 64) scale(374)">
+      <stop stop-color="#0284C7" stop-opacity=".20"/><stop offset="1" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gbc03" cx="0" cy="0" r="1" gradientTransform="translate(100 352) scale(324)">
+      <stop stop-color="#7C3AED" stop-opacity=".16"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grc03" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0v36" fill="none" stroke="#0F172A" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="720" height="400" fill="url(#bgc03)"/>
+  <rect width="720" height="400" fill="url(#grc03)"/>
+  <rect width="720" height="400" fill="url(#gac03)"/>
+  <rect width="720" height="400" fill="url(#gbc03)"/>
+  <rect x="56" y="52" width="46" height="4" rx="2" fill="#0284C7"/><circle cx="360" cy="192" r="132" fill="none" stroke="#0F172A" stroke-opacity=".08" stroke-width="1.5" stroke-dasharray="3 8"/><line x1="360" y1="192" x2="360.0" y2="60.0" stroke="#0284C7" stroke-opacity=".35" stroke-width="1.6"/><rect x="327.0" y="39.0" width="66" height="42" rx="11" fill="#fff" stroke="#0284C7" stroke-opacity=".5" stroke-width="1.6"/><rect x="338.0" y="51.0" width="34" height="5" rx="2.5" fill="#7C3AED" opacity=".55"/><rect x="338.0" y="63.0" width="22" height="5" rx="2.5" fill="#0284C7" opacity=".3"/><line x1="360" y1="192" x2="474.3" y2="126.0" stroke="#0284C7" stroke-opacity=".35" stroke-width="1.6"/><rect x="441.3" y="105.0" width="66" height="42" rx="11" fill="#fff" stroke="#0284C7" stroke-opacity=".5" stroke-width="1.6"/><rect x="452.3" y="117.0" width="34" height="5" rx="2.5" fill="#7C3AED" opacity=".55"/><rect x="452.3" y="129.0" width="22" height="5" rx="2.5" fill="#0284C7" opacity=".3"/><line x1="360" y1="192" x2="474.3" y2="258.0" stroke="#0284C7" stroke-opacity=".35" stroke-width="1.6"/><rect x="441.3" y="237.0" width="66" height="42" rx="11" fill="#fff" stroke="#0284C7" stroke-opacity=".5" stroke-width="1.6"/><rect x="452.3" y="249.0" width="34" height="5" rx="2.5" fill="#7C3AED" opacity=".55"/><rect x="452.3" y="261.0" width="22" height="5" rx="2.5" fill="#0284C7" opacity=".3"/><line x1="360" y1="192" x2="360.0" y2="324.0" stroke="#0284C7" stroke-opacity=".35" stroke-width="1.6"/><rect x="327.0" y="303.0" width="66" height="42" rx="11" fill="#fff" stroke="#0284C7" stroke-opacity=".5" stroke-width="1.6"/><rect x="338.0" y="315.0" width="34" height="5" rx="2.5" fill="#7C3AED" opacity=".55"/><rect x="338.0" y="327.0" width="22" height="5" rx="2.5" fill="#0284C7" opacity=".3"/><line x1="360" y1="192" x2="245.7" y2="258.0" stroke="#0284C7" stroke-opacity=".35" stroke-width="1.6"/><rect x="212.7" y="237.0" width="66" height="42" rx="11" fill="#fff" stroke="#0284C7" stroke-opacity=".5" stroke-width="1.6"/><rect x="223.7" y="249.0" width="34" height="5" rx="2.5" fill="#7C3AED" opacity=".55"/><rect x="223.7" y="261.0" width="22" height="5" rx="2.5" fill="#0284C7" opacity=".3"/><line x1="360" y1="192" x2="245.7" y2="126.0" stroke="#0284C7" stroke-opacity=".35" stroke-width="1.6"/><rect x="212.7" y="105.0" width="66" height="42" rx="11" fill="#fff" stroke="#0284C7" stroke-opacity=".5" stroke-width="1.6"/><rect x="223.7" y="117.0" width="34" height="5" rx="2.5" fill="#7C3AED" opacity=".55"/><rect x="223.7" y="129.0" width="22" height="5" rx="2.5" fill="#0284C7" opacity=".3"/><circle cx="360" cy="192" r="42" fill="#0284C7" opacity=".12"/><circle cx="360" cy="192" r="28" fill="#0284C7"/><circle cx="360" cy="192" r="11" fill="none" stroke="#fff" stroke-width="2.6"/><circle cx="360" cy="192" r="3.6" fill="#fff"/>
+</svg>
