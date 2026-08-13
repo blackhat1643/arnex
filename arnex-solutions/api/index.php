@@ -3,14 +3,31 @@
  * Front controller for hosts with no rewrite engine (Vercel).
  *
  * On Apache these rules live in .htaccess. Vercel's PHP runtime boots
- * `php -S -t <project> api/index.php`, i.e. the built-in server with this file
- * as the router, so mod_rewrite never runs and the same routing has to be
- * expressed here. Pages are untouched and know nothing about this file.
+ * `php -S -t <root> arnex-solutions/api/index.php`, i.e. the built-in server
+ * with this file as the router, so mod_rewrite never runs and the same routing
+ * has to be expressed here. Pages are untouched and know nothing about this
+ * file.
+ *
+ * Reproduce production locally with the runtime's own invocation:
+ *   php -S 127.0.0.1:8012 -t . arnex-solutions/api/index.php
  */
 
 declare(strict_types=1);
 
 $root = dirname(__DIR__);
+
+/* The session is opened by config.php the moment a page includes it, so the
+   save path has to be corrected first. A serverless filesystem is read-only
+   apart from the temp dir, and PHP would warn on every request without this. */
+ini_set('session.save_path', sys_get_temp_dir());
+
+/* Where the platform thinks the web root is. The app sits in a sub-folder of
+   the repository, so on Vercel this is one level above $root — and config.php,
+   which derives BASE_PATH by subtracting it, would prefix every link with
+   /arnex-solutions, a path the public URLs do not have. The router is the
+   authority on where the app root is, so it says so. */
+$docroot = rtrim(str_replace('\\', '/', (string) ($_SERVER['DOCUMENT_ROOT'] ?? '')), '/');
+$_SERVER['DOCUMENT_ROOT'] = $root;
 
 /* This file *is* the rewrite engine, so pretty URLs are live by definition.
    config.php reads this and stops emitting .php links — without it every
@@ -21,7 +38,7 @@ $path = (string) (parse_url((string) ($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_P
 
 /* If a rewrite arrives as the literal lambda path, the platform did not
    preserve the original URI. Home is a better answer than a 404. */
-if ($path === '/api/index.php' || $path === '/api/index' || $path === '/api') {
+if (preg_match('#^/(?:arnex-solutions/)?api(?:/index(?:\.php)?)?$#', $path)) {
     $path = '/';
 }
 
@@ -36,18 +53,33 @@ $private = '#^/(?:includes|handlers|components|storage|uploads|tools|api)(?:/|$)
    shape exactly is also what makes path traversal unrepresentable. */
 $slug = '#^/[a-z0-9][a-z0-9-]*(?:/[a-z0-9][a-z0-9-]*)?$#';
 
-/* The built-in server hands this router every request, including ones that map
-   to a real file. Returning false gives those back to the server to serve as
-   static. On Vercel the filesystem phase has already answered them, so this is
-   dead code there — but it is what makes `php -S -t . api/index.php` locally a
-   faithful rehearsal of production rather than a stylesheet-less approximation.
-   .php is excluded so a source file is never handed over to be executed. */
+/* Static files. Vercel's filesystem phase answers these before the lambda is
+   ever invoked, so this is a safety net there — but it is what makes the local
+   rehearsal serve stylesheets instead of a bare-HTML approximation. */
 if ($path !== '/'
     && !str_ends_with($path, '.php')
     && !preg_match($private, $path)
     && is_file($root . $path)
 ) {
-    return false;
+    /* Handing the file back to the built-in server only works when its document
+       root is the app root; otherwise it would look one level too high. */
+    if ($docroot === $root) {
+        return false;
+    }
+    static $types = [
+        'css' => 'text/css', 'js' => 'application/javascript', 'mjs' => 'application/javascript',
+        'json' => 'application/json', 'map' => 'application/json', 'xml' => 'application/xml',
+        'svg' => 'image/svg+xml', 'png' => 'image/png', 'jpg' => 'image/jpeg',
+        'jpeg' => 'image/jpeg', 'gif' => 'image/gif', 'webp' => 'image/webp',
+        'avif' => 'image/avif', 'ico' => 'image/x-icon', 'woff2' => 'font/woff2',
+        'woff' => 'font/woff', 'mp4' => 'video/mp4', 'webm' => 'video/webm',
+        'pdf' => 'application/pdf', 'txt' => 'text/plain',
+    ];
+    $ext = strtolower(pathinfo($path, PATHINFO_EXTENSION));
+    header('Content-Type: ' . ($types[$ext] ?? 'application/octet-stream'));
+    header('Content-Length: ' . (string) filesize($root . $path));
+    readfile($root . $path);
+    return;
 }
 
 $page = null;

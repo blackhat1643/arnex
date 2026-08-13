@@ -1,11 +1,15 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "functions": {
-    "api/index.php": {
+    "arnex-solutions/api/index.php": {
       "runtime": "vercel-php@0.9.0"
     }
   },
   "routes": [
+    {
+      "src": "^/arnex-solutions(?:/.*)?$",
+      "status": 404
+    },
     {
       "src": "^/(?:includes|handlers|components|storage|uploads|tools)(?:/.*)?$",
       "status": 404
@@ -57,8 +61,13 @@
       "continue": true
     },
 
+    {
+      "src": "^/(assets/.*|robots\\.txt)$",
+      "dest": "/arnex-solutions/$1"
+    },
+
     { "handle": "filesystem" },
 
-    { "src": "^/(?:.*)$", "dest": "/api/index.php" }
+    { "src": "^/(?:.*)$", "dest": "/arnex-solutions/api/index.php" }
   ]
 }

@@ -2,11 +2,9 @@
 # so only drop what the running site genuinely never reads.
 
 # One-off asset generator, run by hand during development.
-tools/
+arnex-solutions/tools/
 
 # Write targets. The serverless filesystem is read-only, so these can never be
 # used in this deployment; the form handlers already treat writing as optional.
-storage/
-uploads/
-
-README.md
+arnex-solutions/storage/
+arnex-solutions/uploads/
