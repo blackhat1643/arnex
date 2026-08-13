@@ -12,7 +12,11 @@ $PAGE_ID    = $PAGE_ID    ?? 'home';
 $PAGE_TITLE = $PAGE_TITLE ?? SITE_NAME;
 $PAGE_DESC  = $PAGE_DESC  ?? SITE_DESC;
 $BODY_CLASS = $BODY_CLASS ?? '';
-$PAGE_URL   = SITE_URL . ($PAGE_ID === 'home' ? '/' : (CLEAN_URLS ? '/' . $PAGE_ID : '/' . $PAGE_ID . '.php'));
+/* Derived from $PAGE_ID, but overridable: the service pages all share the
+   'services' id and would otherwise canonicalise to /services, i.e. ask search
+   engines to drop the seven pages in favour of the index. */
+$PAGE_URL   = $PAGE_URL
+    ?? SITE_URL . ($PAGE_ID === 'home' ? '/' : (CLEAN_URLS ? '/' . $PAGE_ID : '/' . $PAGE_ID . '.php'));
 $OG_IMAGE   = SITE_URL . media('images/og-image.svg');
 
 $ORG_SCHEMA = [

@@ -31,6 +31,8 @@ $contactHref = url('contact') . '?service=' . rawurlencode($serviceName);
 $PAGE_ID    = 'services';
 $PAGE_TITLE = $serviceName . ' — Services | ' . SITE_NAME;
 $PAGE_DESC  = plain($service['lede']);
+/* Every service shares $PAGE_ID, so the canonical URL has to be stated. */
+$PAGE_URL   = SITE_URL . service_url($service['slug']);
 
 $PAGE_SCHEMA = [
     '@context'    => 'https://schema.org',
