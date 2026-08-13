@@ -34,7 +34,7 @@ define('SITE_LAT',        '40.343880');
 define('SITE_LNG',        '-74.628290');
 
 define('SITE_FOUNDED',    '2018');
-define('ASSET_VERSION',   '5.5.0');
+define('ASSET_VERSION',   '5.6.0');
 
 /**
  * Base URL detection — works from a sub-folder (localhost/arnex-solutions) or a

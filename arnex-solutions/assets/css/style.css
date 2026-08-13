@@ -1608,9 +1608,13 @@ select.field__control {
 .footer__wordmark { position: relative; overflow: hidden; padding-block: clamp(.4rem, 1.4vw, 1.2rem); border-top: 1px solid var(--line-faint); display: grid; place-items: center; }
 .footer__wordmark span {
   display: block; font-family: var(--font-display); font-weight: 700;
-  font-size: clamp(3.4rem, 16vw, 15rem); line-height: 1; letter-spacing: -.05em;
+  /* The glyphs run ~9.4x the font-size wide, so anything above ~9.6vw clips
+     the name — it was rendering as "ARNEX SOLU" at every width. */
+  font-size: clamp(1.6rem, 9.2vw, 10rem); line-height: 1; letter-spacing: -.05em;
   white-space: nowrap; user-select: none;
-  background: linear-gradient(180deg, rgba(var(--ink), .1), rgba(var(--ink), .02));
+  /* Was .1 -> .02, which is ~1.25:1 on the footer's own background: present in
+     the DOM, invisible on screen. */
+  background: linear-gradient(180deg, rgba(var(--ink), .28), rgba(var(--ink), .1));
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 

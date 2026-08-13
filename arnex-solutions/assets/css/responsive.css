@@ -181,7 +181,7 @@
   .footer__nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer__bottom { flex-direction: column; align-items: flex-start; gap: .9rem; }
   .footer__legal { gap: 1.1rem; }
-  .footer__wordmark span { font-size: 21vw; }
+  /* base clamp already fits the full name; 21vw clipped it hard */
 }
 
 /* --- Very small (≤ 380) ------------------------------------------------- */
